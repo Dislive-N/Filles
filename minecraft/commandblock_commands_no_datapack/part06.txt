@@ -1,0 +1,40 @@
+execute positioned ~55 ~ ~10 run setblock ~2 ~21 ~11 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-2 ~-20 ~-11 run fill ~-30 ~2 ~-18 ~-26 ~5 ~-14 oak_leaves[persistent=true]"}
+execute positioned ~55 ~ ~10 run setblock ~1 ~21 ~11 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-1 ~-20 ~-11 run fill ~-20 ~-2 ~-28 ~-20 ~3 ~-28 oak_log[axis=y]"}
+execute positioned ~55 ~ ~10 run setblock ~0 ~21 ~11 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-0 ~-20 ~-11 run fill ~-22 ~2 ~-30 ~-18 ~5 ~-26 oak_leaves[persistent=true]"}
+execute positioned ~55 ~ ~10 run setblock ~0 ~21 ~12 minecraft:chain_command_block[facing=east]{auto:1b,Command:"execute positioned ~-0 ~-20 ~-12 run fill ~20 ~-2 ~-28 ~20 ~3 ~-28 oak_log[axis=y]"}
+execute positioned ~55 ~ ~10 run setblock ~1 ~21 ~12 minecraft:chain_command_block[facing=east]{auto:1b,Command:"execute positioned ~-1 ~-20 ~-12 run fill ~18 ~2 ~-30 ~22 ~5 ~-26 oak_leaves[persistent=true]"}
+execute positioned ~55 ~ ~10 run setblock ~2 ~21 ~12 minecraft:chain_command_block[facing=east]{auto:1b,Command:"execute positioned ~-2 ~-20 ~-12 run fill ~28 ~-2 ~-16 ~28 ~3 ~-16 oak_log[axis=y]"}
+execute positioned ~55 ~ ~10 run setblock ~3 ~21 ~12 minecraft:chain_command_block[facing=east]{auto:1b,Command:"execute positioned ~-3 ~-20 ~-12 run fill ~26 ~2 ~-18 ~30 ~5 ~-14 oak_leaves[persistent=true]"}
+execute positioned ~55 ~ ~10 run setblock ~4 ~21 ~12 minecraft:chain_command_block[facing=east]{auto:1b,Command:"execute positioned ~-4 ~-20 ~-12 run fill ~-30 ~-2 ~9 ~-30 ~3 ~9 oak_log[axis=y]"}
+execute positioned ~55 ~ ~10 run setblock ~5 ~21 ~12 minecraft:chain_command_block[facing=east]{auto:1b,Command:"execute positioned ~-5 ~-20 ~-12 run fill ~-32 ~2 ~7 ~-28 ~5 ~11 oak_leaves[persistent=true]"}
+execute positioned ~55 ~ ~10 run setblock ~6 ~21 ~12 minecraft:chain_command_block[facing=east]{auto:1b,Command:"execute positioned ~-6 ~-20 ~-12 run fill ~30 ~-2 ~9 ~30 ~3 ~9 oak_log[axis=y]"}
+execute positioned ~55 ~ ~10 run setblock ~7 ~21 ~12 minecraft:chain_command_block[facing=east]{auto:1b,Command:"execute positioned ~-7 ~-20 ~-12 run fill ~28 ~2 ~7 ~32 ~5 ~11 oak_leaves[persistent=true]"}
+execute positioned ~55 ~ ~10 run setblock ~8 ~21 ~12 minecraft:chain_command_block[facing=east]{auto:1b,Command:"execute positioned ~-8 ~-20 ~-12 run fill ~-20 ~-2 ~25 ~-20 ~3 ~25 oak_log[axis=y]"}
+execute positioned ~55 ~ ~10 run setblock ~9 ~21 ~12 minecraft:chain_command_block[facing=east]{auto:1b,Command:"execute positioned ~-9 ~-20 ~-12 run fill ~-22 ~2 ~23 ~-18 ~5 ~27 oak_leaves[persistent=true]"}
+execute positioned ~55 ~ ~10 run setblock ~10 ~21 ~12 minecraft:chain_command_block[facing=east]{auto:1b,Command:"execute positioned ~-10 ~-20 ~-12 run fill ~20 ~-2 ~25 ~20 ~3 ~25 oak_log[axis=y]"}
+execute positioned ~55 ~ ~10 run setblock ~11 ~21 ~12 minecraft:chain_command_block[facing=east]{auto:1b,Command:"execute positioned ~-11 ~-20 ~-12 run fill ~18 ~2 ~23 ~22 ~5 ~27 oak_leaves[persistent=true]"}
+execute positioned ~55 ~ ~10 run setblock ~12 ~21 ~12 minecraft:chain_command_block[facing=east]{auto:1b,Command:"execute positioned ~-12 ~-20 ~-12 run fill ~-19 ~-1 ~0 ~-15 ~-1 ~0 smooth_quartz_slab"}
+execute positioned ~55 ~ ~10 run setblock ~13 ~21 ~12 minecraft:chain_command_block[facing=east]{auto:1b,Command:"execute positioned ~-13 ~-20 ~-12 run setblock ~-17 ~-1 ~-1 lantern"}
+execute positioned ~55 ~ ~10 run setblock ~14 ~21 ~12 minecraft:chain_command_block[facing=east]{auto:1b,Command:"execute positioned ~-14 ~-20 ~-12 run fill ~15 ~-1 ~0 ~19 ~-1 ~0 smooth_quartz_slab"}
+execute positioned ~55 ~ ~10 run setblock ~15 ~21 ~12 minecraft:chain_command_block[facing=east]{auto:1b,Command:"execute positioned ~-15 ~-20 ~-12 run setblock ~17 ~-1 ~-1 lantern"}
+execute positioned ~55 ~ ~10 run setblock ~16 ~21 ~12 minecraft:chain_command_block[facing=south]{auto:1b,Command:"execute positioned ~-16 ~-20 ~-12 run fill ~-2 ~-1 ~-18 ~2 ~-1 ~-18 smooth_quartz_slab"}
+execute positioned ~55 ~ ~10 run setblock ~16 ~21 ~13 minecraft:chain_command_block[facing=south]{auto:1b,Command:"execute positioned ~-16 ~-20 ~-13 run setblock ~0 ~-1 ~-19 lantern"}
+execute positioned ~55 ~ ~10 run setblock ~15 ~21 ~13 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-15 ~-20 ~-13 run fill ~-2 ~-1 ~18 ~2 ~-1 ~18 smooth_quartz_slab"}
+execute positioned ~55 ~ ~10 run setblock ~14 ~21 ~13 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-14 ~-20 ~-13 run setblock ~0 ~-1 ~17 lantern"}
+execute positioned ~55 ~ ~10 run setblock ~13 ~21 ~13 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-13 ~-20 ~-13 run fill ~60 ~-3 ~44 ~84 ~-3 ~68 coarse_dirt"}
+execute positioned ~55 ~ ~10 run setblock ~12 ~21 ~13 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-12 ~-20 ~-13 run fill ~62 ~-2 ~46 ~82 ~-2 ~66 grass_block"}
+execute positioned ~55 ~ ~10 run setblock ~11 ~21 ~13 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-11 ~-20 ~-13 run fill ~64 ~-1 ~48 ~80 ~-1 ~64 smooth_quartz"}
+execute positioned ~55 ~ ~10 run setblock ~10 ~21 ~13 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-10 ~-20 ~-13 run fill ~62 ~0 ~46 ~82 ~0 ~66 smooth_sandstone"}
+execute positioned ~55 ~ ~10 run setblock ~9 ~21 ~13 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-9 ~-20 ~-13 run fill ~65 ~-9 ~49 ~79 ~-4 ~63 black_concrete hollow"}
+execute positioned ~55 ~ ~10 run setblock ~8 ~21 ~13 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-8 ~-20 ~-13 run fill ~66 ~-8 ~50 ~78 ~-5 ~62 air"}
+execute positioned ~55 ~ ~10 run setblock ~7 ~21 ~13 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-7 ~-20 ~-13 run fill ~68 ~-5 ~51 ~76 ~-5 ~61 polished_deepslate"}
+execute positioned ~55 ~ ~10 run setblock ~6 ~21 ~13 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-6 ~-20 ~-13 run fill ~70 ~-4 ~51 ~74 ~-4 ~52 black_concrete"}
+execute positioned ~55 ~ ~10 run setblock ~5 ~21 ~13 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-5 ~-20 ~-13 run fill ~70 ~-3 ~51 ~74 ~-3 ~51 white_concrete"}
+execute positioned ~55 ~ ~10 run setblock ~4 ~21 ~13 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-4 ~-20 ~-13 run fill ~67 ~-7 ~53 ~77 ~-7 ~53 red_concrete"}
+execute positioned ~55 ~ ~10 run setblock ~3 ~21 ~13 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-3 ~-20 ~-13 run fill ~67 ~-7 ~59 ~77 ~-7 ~59 red_concrete"}
+execute positioned ~55 ~ ~10 run setblock ~2 ~21 ~13 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-2 ~-20 ~-13 run fill ~68 ~-6 ~54 ~76 ~-6 ~54 red_concrete"}
+execute positioned ~55 ~ ~10 run setblock ~1 ~21 ~13 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-1 ~-20 ~-13 run fill ~68 ~-6 ~58 ~76 ~-6 ~58 red_concrete"}
+execute positioned ~55 ~ ~10 run setblock ~0 ~21 ~13 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-0 ~-20 ~-13 run fill ~69 ~-5 ~55 ~75 ~-5 ~55 red_concrete"}
+execute positioned ~55 ~ ~10 run setblock ~0 ~21 ~14 minecraft:chain_command_block[facing=east]{auto:1b,Command:"execute positioned ~-0 ~-20 ~-14 run fill ~69 ~-5 ~57 ~75 ~-5 ~57 red_concrete"}
+execute positioned ~55 ~ ~10 run setblock ~1 ~21 ~14 minecraft:chain_command_block[facing=east]{auto:1b,Command:"execute positioned ~-1 ~-20 ~-14 run fill ~64 ~-4 ~54 ~64 ~-1 ~58 quartz_stairs[facing=east]"}
+execute positioned ~55 ~ ~10 run setblock ~2 ~21 ~14 minecraft:chain_command_block[facing=east]{auto:1b,Command:"execute positioned ~-2 ~-20 ~-14 run fill ~80 ~-4 ~54 ~80 ~-1 ~58 quartz_stairs[facing=west]"}
