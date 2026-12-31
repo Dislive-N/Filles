@@ -285,7 +285,7 @@ def build_details() -> None:
     # Orchard trees with varied spacing and canopy sizes.
     tree_points = []
     for i in range(24):
-        angle = 2 * math.pi * i / 36
+        angle = 2 * math.pi * i / 24
         radius = 27 + (i % 4) * 2
         x = round(radius * math.cos(angle))
         z = round(radius * math.sin(angle))
@@ -359,7 +359,7 @@ def build_details() -> None:
     # Segmented glass cylinder around the existing pavilion.
     circumference = []
     for i in range(24):
-        angle = 2 * math.pi * i / 32
+        angle = 2 * math.pi * i / 24
         x = tx + round(12 * math.cos(angle))
         z = tz + round(12 * math.sin(angle))
         if (x, z) not in circumference:
@@ -374,7 +374,7 @@ def build_details() -> None:
         half = int(math.sqrt(max(0, 15 * 15 - dz * dz)))
         fill(section, tx - half, 6, tz + dz, tx + half, 6, tz + dz, "black_concrete")
     for i in range(32):
-        angle = 2 * math.pi * i / 32
+        angle = 2 * math.pi * i / 24
         x = tx + round(16 * math.cos(angle))
         z = tz + round(16 * math.sin(angle))
         setblock(section, x, 6, z, "smooth_quartz_slab")
@@ -461,7 +461,7 @@ def build_details() -> None:
     section = "11 — Wider campus parkland"
     outer_trees = []
     for i in range(32):
-        angle = 2 * math.pi * i / 48
+        angle = 2 * math.pi * i / 32
         radius = 76 + (i % 4) * 5
         x = round(radius * math.cos(angle))
         z = round(radius * math.sin(angle))
