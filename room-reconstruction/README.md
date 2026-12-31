@@ -4,17 +4,17 @@ Project started: 2026-12-31.
 
 ## Source material
 - Original archive: 27 photos and one video (48.38 seconds).
-- Reference dimension: bed is 90 x 200 cm.
-- Appearance is being matched to the supplied photos and video.
+- Reference dimension supplied by the user: bed mattress is 90 × 200 cm.
+- Colours, lighting and visible furnishings are being matched to the supplied photos/video.
 
 ## Current reconstruction
-- Version: v2 blockout, GLB.
-- Room envelope is provisional: approximately 2.85 m wide x 4.20 m long x 2.55 m high.
-- Included: room shell, floor and ceiling textures, bed, wardrobe, desk/computer, chair, TV, window, shelves, ceiling light, RGB string lights, wall decoration and a small Christmas tree.
-- The room envelope and furniture placement are estimates, not measured dimensions. The bed is modeled to the supplied 90 x 200 cm reference.
+- Current version: v3 blockout, GLB.
+- Provisional room envelope: approximately 2.85 m wide × 4.20 m long × 2.55 m high.
+- The current arrangement inferred from the reference views: bed along the left long wall; large window on the far short wall; PC/gaming area and shelves along the right long wall; door and TV on the near short wall; wardrobe along the right side near the entrance.
+- Included: room shell, procedural wall/floor/ceiling textures, bed and patchwork bedding, wardrobe with sliding doors/open cubbies, laptop table, bedside table, window and blinds, Christmas tree, gaming desk/monitor/PC/chair, shelves, door, TV, wall wiring, tinsel, RGB lights and ceiling lamp.
 
 ## Accuracy notes
-This is an iterative reconstruction, not a photogrammetry scan. The model still needs camera-matched validation against the original photos/video and refinement of furniture positions, wall openings, and details.
+This is an iterative manual reconstruction, not a photogrammetry scan. The bed mattress is modeled to the supplied 90 × 200 cm reference. Room dimensions, wall openings and the other furniture sizes are estimates inferred from perspective images and still require validation. See [V3-NOTES.md](V3-NOTES.md) for the detailed change log and asset status.
 
 ## Working files
-The current GLB and generated texture files are maintained in the active ChatGPT work session. They have not yet been attached to this repository because the connected GitHub file tool supports text-file creation, not direct binary asset upload.
+The current GLB and rendered plan were created in the active ChatGPT work session. They have not yet been committed to this repository because the connected GitHub tools expose text-file creation but no binary asset-upload action. The repository contains project documentation only; it does not yet contain the GLB model or image assets.
