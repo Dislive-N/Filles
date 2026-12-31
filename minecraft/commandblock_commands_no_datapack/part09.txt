@@ -1,0 +1,20 @@
+execute positioned ~55 ~ ~10 run setblock ~15 ~21 ~18 minecraft:chain_command_block[facing=east]{auto:1b,Command:"execute positioned ~-15 ~-20 ~-18 run fill ~69 ~2 ~55 ~75 ~6 ~61 oak_leaves[persistent=true]"}
+execute positioned ~55 ~ ~10 run setblock ~16 ~21 ~18 minecraft:chain_command_block[facing=south]{auto:1b,Command:"execute positioned ~-16 ~-20 ~-18 run fill ~-58 ~-2 ~68 ~-58 ~4 ~68 oak_log[axis=y]"}
+execute positioned ~55 ~ ~10 run setblock ~16 ~21 ~19 minecraft:chain_command_block[facing=south]{auto:1b,Command:"execute positioned ~-16 ~-20 ~-19 run fill ~-61 ~2 ~65 ~-55 ~6 ~71 oak_leaves[persistent=true]"}
+execute positioned ~55 ~ ~10 run setblock ~15 ~21 ~19 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-15 ~-20 ~-19 run fill ~-80 ~-2 ~42 ~-80 ~5 ~42 oak_log[axis=y]"}
+execute positioned ~55 ~ ~10 run setblock ~14 ~21 ~19 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-14 ~-20 ~-19 run fill ~-83 ~3 ~39 ~-77 ~7 ~45 oak_leaves[persistent=true]"}
+execute positioned ~55 ~ ~10 run setblock ~13 ~21 ~19 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-13 ~-20 ~-19 run fill ~-58 ~-2 ~-36 ~-58 ~2 ~-36 birch_log[axis=y]"}
+execute positioned ~55 ~ ~10 run setblock ~12 ~21 ~19 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-12 ~-20 ~-19 run fill ~-60 ~1 ~-38 ~-56 ~4 ~-34 oak_leaves[persistent=true]"}
+execute positioned ~55 ~ ~10 run setblock ~11 ~21 ~19 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-11 ~-20 ~-19 run fill ~-38 ~-2 ~-36 ~-38 ~2 ~-36 birch_log[axis=y]"}
+execute positioned ~55 ~ ~10 run setblock ~10 ~21 ~19 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-10 ~-20 ~-19 run fill ~-40 ~1 ~-38 ~-36 ~4 ~-34 oak_leaves[persistent=true]"}
+execute positioned ~55 ~ ~10 run setblock ~9 ~21 ~19 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-9 ~-20 ~-19 run fill ~38 ~-2 ~-36 ~38 ~2 ~-36 birch_log[axis=y]"}
+execute positioned ~55 ~ ~10 run setblock ~8 ~21 ~19 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-8 ~-20 ~-19 run fill ~36 ~1 ~-38 ~40 ~4 ~-34 oak_leaves[persistent=true]"}
+execute positioned ~55 ~ ~10 run setblock ~7 ~21 ~19 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-7 ~-20 ~-19 run fill ~58 ~-2 ~-36 ~58 ~2 ~-36 birch_log[axis=y]"}
+execute positioned ~55 ~ ~10 run setblock ~6 ~21 ~19 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-6 ~-20 ~-19 run fill ~56 ~1 ~-38 ~60 ~4 ~-34 oak_leaves[persistent=true]"}
+execute positioned ~55 ~ ~10 run setblock ~5 ~21 ~19 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-5 ~-20 ~-19 run fill ~-58 ~-2 ~36 ~-58 ~2 ~36 birch_log[axis=y]"}
+execute positioned ~55 ~ ~10 run setblock ~4 ~21 ~19 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-4 ~-20 ~-19 run fill ~-60 ~1 ~34 ~-56 ~4 ~38 oak_leaves[persistent=true]"}
+execute positioned ~55 ~ ~10 run setblock ~3 ~21 ~19 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-3 ~-20 ~-19 run fill ~58 ~-2 ~36 ~58 ~2 ~36 birch_log[axis=y]"}
+execute positioned ~55 ~ ~10 run setblock ~2 ~21 ~19 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute positioned ~-2 ~-20 ~-19 run fill ~56 ~1 ~34 ~60 ~4 ~38 oak_leaves[persistent=true]"}
+execute positioned ~55 ~ ~10 run setblock ~1 ~21 ~19 minecraft:chain_command_block[facing=west]{auto:1b,Command:"execute if entity @e[type=minecraft:marker,tag=commandbuild_never_exists] run say noop"}
+execute positioned ~55 ~ ~10 run setblock ~0 ~21 ~19 minecraft:chain_command_block[facing=east]{auto:1b,Command:"fill ~ ~ ~ ~16 ~ ~-19 air"}
+execute positioned ~55 ~ ~10 run setblock ~0 ~21 ~0 minecraft:repeating_command_block[facing=east]{auto:1b,Command:"execute positioned ~-0 ~-20 ~-0 run fill ~-50 ~-7 ~-50 ~50 ~-7 ~50 smooth_quartz"}
