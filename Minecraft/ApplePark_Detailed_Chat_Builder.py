@@ -68,7 +68,7 @@ def build_details() -> None:
     # This dresses the existing ring; it does not change its footprint.
     # ---------------------------------------------------------------
     section = "01 — Glass facade and white structural mullions"
-    for p in range(-36, 37, 4):
+    for p in range(-32, 33, 8):
         if abs(p) <= 4:
             continue
         fill(section, p, -5, -55, p, 11, -55, "white_concrete")
@@ -76,7 +76,7 @@ def build_details() -> None:
         fill(section, -55, -5, p, -55, 11, p, "white_concrete")
         fill(section, 55, -5, p, 55, 11, p, "white_concrete")
 
-    for p in range(-36, 37, 6):
+    for p in range(-30, 31, 10):
         if abs(p) <= 6:
             continue
         fill(section, -40, -5, p, -40, 11, p, "white_concrete")
@@ -94,7 +94,7 @@ def build_details() -> None:
             fill(section, x, y, 6, x, y, 38, "smooth_quartz_slab")
 
     # Interior-facing gallery rails and fine window divisions.
-    for p in range(-34, 35, 8):
+    for p in range(-30, 31, 12):
         if abs(p) <= 6:
             continue
         fill(section, p, -4, -41, p, 10, -41, "white_stained_glass_pane")
@@ -156,7 +156,7 @@ def build_details() -> None:
     # 64 furnished desks, with monitors, chairs and task lights.
     # ---------------------------------------------------------------
     section = "03 — Office floors and workstations"
-    positions = (-28, -14, 14, 28)
+    positions = (-24, 24)
     for floor_y in (0, 3, 6, 9):
         # North and south wings.
         for x in positions:
@@ -165,14 +165,12 @@ def build_details() -> None:
             setblock(section, x, floor_y + 2, -50, "black_concrete")
             setblock(section, x, floor_y + 1, -47,
                      "spruce_stairs[facing=north]")
-            setblock(section, x + 2, floor_y + 1, -49, "flower_pot")
 
             fill(section, x - 1, floor_y + 1, 49,
                  x + 1, floor_y + 1, 49, "dark_oak_slab")
             setblock(section, x, floor_y + 2, 50, "black_concrete")
             setblock(section, x, floor_y + 1, 47,
                      "spruce_stairs[facing=south]")
-            setblock(section, x - 2, floor_y + 1, 49, "flower_pot")
 
         # East and west wings.
         for z in positions:
@@ -202,7 +200,7 @@ def build_details() -> None:
                  "light_gray_stained_glass")
 
         # Meeting tables in each wing, plus recessed ceiling lighting.
-        for cx, cz in ((0, -46), (0, 46), (-46, 0), (46, 0)):
+        for cx, cz in ((0, -46), (0, 46)):
             if cz != 0:
                 fill(section, cx - 2, floor_y + 1, cz - 1,
                      cx + 2, floor_y + 1, cz + 1, "dark_oak_planks")
@@ -220,14 +218,13 @@ def build_details() -> None:
                 setblock(section, cx, floor_y + 1, cz + 3,
                          "spruce_stairs[facing=north]")
 
-        for lx, lz in ((-32, -48), (32, -48), (-32, 48), (32, 48),
-                       (-48, -32), (-48, 32), (48, -32), (48, 32)):
+        for lx, lz in ((-32, -48), (32, -48), (-48, 32), (48, 32)):
             setblock(section, lx, floor_y + 2, lz, "sea_lantern")
 
     # Shared lounge corners: sofas and low coffee tables on each floor.
     section = "04 — Collaboration lounges"
     for floor_y in (0, 3, 6, 9):
-        for cx, cz in ((-45, -25), (45, -25), (-45, 25), (45, 25)):
+        for cx, cz in ((-45, -25), (45, 25)):
             fill(section, cx - 2, floor_y + 1, cz,
                  cx + 2, floor_y + 1, cz, "gray_wool")
             fill(section, cx - 2, floor_y + 2, cz,
@@ -287,7 +284,7 @@ def build_details() -> None:
 
     # Orchard trees with varied spacing and canopy sizes.
     tree_points = []
-    for i in range(36):
+    for i in range(24):
         angle = 2 * math.pi * i / 36
         radius = 27 + (i % 4) * 2
         x = round(radius * math.cos(angle))
@@ -361,7 +358,7 @@ def build_details() -> None:
     tx, tz = 78, 55
     # Segmented glass cylinder around the existing pavilion.
     circumference = []
-    for i in range(32):
+    for i in range(24):
         angle = 2 * math.pi * i / 32
         x = tx + round(12 * math.cos(angle))
         z = tz + round(12 * math.sin(angle))
@@ -373,7 +370,7 @@ def build_details() -> None:
             fill(section, x, 1, z, x, 5, z, "white_concrete")
 
     # Carbon-fibre roof: a thin circular disk with a fine outer rim.
-    for dz in range(-15, 16):
+    for dz in range(-15, 16, 2):
         half = int(math.sqrt(max(0, 15 * 15 - dz * dz)))
         fill(section, tx - half, 6, tz + dz, tx + half, 6, tz + dz, "black_concrete")
     for i in range(32):
@@ -386,10 +383,10 @@ def build_details() -> None:
     fill(section, tx - 9, -4, tz + 2, tx + 9, -4, tz + 15, "black_concrete")
     fill(section, tx - 7, -3, tz + 14, tx + 7, -2, tz + 14, "black_concrete")
     fill(section, tx - 1, -3, tz + 3, tx + 1, -2, tz + 13, "smooth_quartz")
-    for row in range(7):
+    for row in range(5):
         z = tz + 4 + row
         y = -3 + (row // 3)
-        for col in range(-6, 7, 2):
+        for col in range(-4, 5, 2):
             setblock(section, tx + col, y, z, "red_concrete")
         fill(section, tx - 8, y, z, tx - 7, y, z, "dark_oak_stairs[facing=south]")
         fill(section, tx + 7, y, z, tx + 8, y, z, "dark_oak_stairs[facing=south]")
@@ -428,8 +425,8 @@ def build_details() -> None:
     section = "10 — Fitness and sports facilities"
     fx, fz = -78, 18
     # Treadmill rows.
-    for z in (-6, -1, 4):
-        for x in (-88, -82, -76, -70):
+    for z in (-4, 4):
+        for x in (-86, -80, -74, -68):
             fill(section, x - 1, 1, fz + z, x + 1, 1, fz + z, "gray_concrete")
             fill(section, x - 1, 2, fz + z, x + 1, 2, fz + z, "black_concrete")
             setblock(section, x, 2, fz + z - 1, "iron_trapdoor")
@@ -463,7 +460,7 @@ def build_details() -> None:
     # ---------------------------------------------------------------
     section = "11 — Wider campus parkland"
     outer_trees = []
-    for i in range(48):
+    for i in range(32):
         angle = 2 * math.pi * i / 48
         radius = 76 + (i % 4) * 5
         x = round(radius * math.cos(angle))
