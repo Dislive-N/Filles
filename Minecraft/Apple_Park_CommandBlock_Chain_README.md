@@ -1,51 +1,52 @@
 # Apple Park — native command-block chain
 
-**Target:** Minecraft Java Edition 1.21.11 with Fabric. No command minecarts and no datapack.
+**Minecraft Java Edition 1.21.11 + Fabric.** No command minecarts, no datapack, no changes to the Apple Park building plan.
 
-## Setup
+## Required blocks
 
-This build uses **122 real command blocks**:
-- BLOCK 0: one Impulse command block.
-- BLOCK 1–121: 121 Chain command blocks.
+Use the shortest sequence for the unchanged build:
+- **1 Impulse command block** (BLOCK 0)
+- **120 Chain command blocks** (BLOCK 1–120)
+- **1 button** attached to the impulse block
 
-Place the impulse block at the chosen site edge. Its arrow must face **west (-X)**. Place all 121 chain blocks in one straight line immediately west of it, at the same Y and Z, all with arrows facing west.
+Total: **121 command blocks + one button**. The final non-building status message was removed to save one block; the 121 building operations remain unchanged.
 
-Configure BLOCK 0:
+## Place the chain
+
+1. Place the impulse block at the build origin edge. Its arrow must face **west (-X)**.
+2. Place the 120 chain blocks directly adjacent in one straight line to the **west**, all at the same Y and Z. Every chain-block arrow must also face west, pointing into the next block.
+3. Attach one button to the impulse block.
+
+## Settings
+
+BLOCK 0:
 - Impulse
 - Unconditional
 - Needs Redstone
 
-Configure every chain block:
+BLOCK 1–120:
 - Chain
 - Unconditional
 - Always Active
 
-The first command goes into the impulse block. Each next line goes into the next chain block to the west. The commands-only TXT is already ordered from BLOCK 0 through BLOCK 121; one line per command block.
+## Insert commands
 
-## Build origin and site
+Open [Apple_Park_CommandBlock_Chain_1.21.11.txt](Apple_Park_CommandBlock_Chain_1.21.11.txt). It contains **121 lines** in execution order:
+- Line 1 → impulse block
+- Line 2 → first chain block
+- …
+- Line 121 → last chain block
 
-The center of the Ring Building is **65 blocks east (+X)** of the impulse block and **one block below** its Y coordinate. Keep approximately 220 × 220 blocks clear around the ring center.
+Do not skip, rearrange, or duplicate lines.
 
-The command-block line extends west, away from the build. Its length is 121 blocks. Keep the line and build chunks loaded. For a low simulation-distance server, stand roughly halfway along the command-block line before pressing the button or raise simulation distance temporarily.
+## Build position
 
-## What this version builds
+The center of the Ring Building is **65 blocks east (+X)** of the impulse block and **one block below** its Y coordinate. Clear approximately 220 × 220 blocks around the center. Keep the entire chain loaded while running it.
 
-- Large rounded/octagonal approximation of the Ring Building.
-- Six floor plates: two basement levels and four above-ground levels.
-- Outer and inner glazed curtain walls, corner bevels and white mullions.
-- Blue solar-panel roof.
-- Four vertical light wells and four elevator cores with ladders.
-- Office/meeting-room modules and cafeteria counters.
-- Central lawn, paths, reflecting pool, trees and lights.
-- Steve Jobs Theater pavilion.
-- Visitor Center.
-- Fitness & Wellness Center and outdoor court.
-- Arrival road, parking and landscaped trees.
+## Structure preserved
 
-## Verification and limitations
+This command-block setup does not redesign the Apple Park build. It only changes how the existing 121 construction commands are executed. The ring, interior opening, levels, glass curtain walls, roof, courtyard, theatre, Visitor Center, fitness building, roads and landscaping remain as in the original command list.
 
-- 122 total command blocks.
-- Largest `/fill` region: 12,769 blocks (below 32,768).
-- Each command line is short and runs in a normal command block.
-- No command-block minecarts, no datapack, no falling-block passenger stack.
-- Static command/volume checks completed. This was **not** executed in a live Minecraft client/server. Back up the world before running.
+## Limitations
+
+The command list was checked for line count and fill-volume limits, but has not been run in a live Minecraft client/server. Back up the world before execution.
