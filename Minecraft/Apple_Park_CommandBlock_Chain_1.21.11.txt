@@ -119,4 +119,3 @@ execute positioned ~182 ~-1 ~ run fill ~78 ~0 ~-80 ~78 ~5 ~-80 oak_log[axis=y]
 execute positioned ~183 ~-1 ~ run fill ~75 ~4 ~-83 ~81 ~7 ~-77 oak_leaves[persistent=true]
 execute positioned ~184 ~-1 ~ run fill ~82 ~0 ~22 ~82 ~5 ~22 oak_log[axis=y]
 execute positioned ~185 ~-1 ~ run fill ~79 ~4 ~19 ~85 ~7 ~25 oak_leaves[persistent=true]
-execute positioned ~186 ~-1 ~ run say APPLE PARK BUILD SEQUENCE FINISHED
