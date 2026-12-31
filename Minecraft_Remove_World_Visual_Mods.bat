@@ -2,47 +2,38 @@
 setlocal
 chcp 65001 >nul
 title Minecraft - remove world visual mods
-
-rem Put this BAT directly inside the Minecraft mods folder.
 set "MODS_DIR=%~dp0"
 
 echo ============================================================
-echo Minecraft - remove in-world visual effects
+echo Minecraft - remove in-world visual mods
 echo ============================================================
 echo.
-echo The following 13 mods will be moved to the Windows Recycle Bin:
+echo This script searches by filename pattern, so minor version
+echo differences will NOT prevent files from being found.
 echo.
-echo physics-mod-3.1.40-mc-1.21.11-fabric.jar
-echo eg_particle_interactions-v0.9.1-fabric-mc1.21.11.jar
-echo particlerain-4.0.0-beta.10+1.21.11-fabric.jar
-echo particular-1.21.11-Fabric-1.3.2.jar
-echo visuality-0.7.13+1.21.11.jar
-echo wakes-0.5.1+1.21.11.jar
-echo lambdynamiclights-4.9.1+1.21.11.jar
-echo vectorientation-1.1-1.21.10.jar
-echo CameraOverhaul-v2.1.1-fabric+mc[1.21.11].jar
-echo HMI 5.1.1 (1.21.11).jar
-echo continuity-3.0.1-beta.1+1.21.11.jar
-echo entity_model_features-3.2.4-1.21.11-fabric.jar
-echo entity_texture_features_1.21.11-fabric-7.1.jar
+echo It will move these mod groups to the Windows Recycle Bin:
+echo Physics, particles, weather, water effects, dynamic lights,
+echo falling-block effects, camera/hand animations and custom
+echo connected/entity textures.
 echo.
-echo Sodium, sounds, interface mods and library mods will stay.
-echo Folder: "%MODS_DIR%"
+echo It will NOT remove Sodium, sound mods, interface mods,
+echo or library/dependency mods.
 echo.
-choice /C YN /M "Continue"
+echo Mods folder: "%MODS_DIR%"
+echo.
+choice /C YN /M "Search and move matching mods to Recycle Bin"
 if errorlevel 2 goto cancelled
 
-powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -Command "$ErrorActionPreference='Stop'; Add-Type -AssemblyName Microsoft.VisualBasic; $base=$env:MODS_DIR; $files=@('physics-mod-3.1.40-mc-1.21.11-fabric.jar','eg_particle_interactions-v0.9.1-fabric-mc1.21.11.jar','particlerain-4.0.0-beta.10+1.21.11-fabric.jar','particular-1.21.11-Fabric-1.3.2.jar','visuality-0.7.13+1.21.11.jar','wakes-0.5.1+1.21.11.jar','lambdynamiclights-4.9.1+1.21.11.jar','vectorientation-1.1-1.21.10.jar','CameraOverhaul-v2.1.1-fabric+mc[1.21.11].jar','HMI 5.1.1 (1.21.11).jar','continuity-3.0.1-beta.1+1.21.11.jar','entity_model_features-3.2.4-1.21.11-fabric.jar','entity_texture_features_1.21.11-fabric-7.1.jar'); $moved=0; $missing=0; $failed=0; foreach($name in $files){ $path=Join-Path $base $name; if(Test-Path -LiteralPath $path -PathType Leaf){ try{ [Microsoft.VisualBasic.FileIO.FileSystem]::DeleteFile($path,[Microsoft.VisualBasic.FileIO.UIOption]::OnlyErrorDialogs,[Microsoft.VisualBasic.FileIO.RecycleOption]::SendToRecycleBin); Write-Host ('Moved to Recycle Bin: '+$name); $moved++ } catch{ Write-Host ('FAILED: '+$name+' - '+$_.Exception.Message); $failed++ } } else { Write-Host ('Not found, skipped: '+$name); $missing++ } }; Write-Host ''; Write-Host ('Moved: '+$moved+' | Not found: '+$missing+' | Failed: '+$failed); if($failed -gt 0){ exit 2 }"
+powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -Command "$ErrorActionPreference='Stop'; try { Add-Type -AssemblyName Microsoft.VisualBasic -ErrorAction Stop; $dir=$env:MODS_DIR; if(-not (Test-Path -LiteralPath $dir -PathType Container)){ throw ('Mods folder not found: '+$dir) }; $patterns=@('physics-mod-*.jar','eg_particle_interactions-*.jar','particlerain-*.jar','particular-*.jar','visuality-*.jar','wakes-*.jar','lambdynamiclights-*.jar','vectorientation-*.jar','CameraOverhaul-*.jar','HMI *.jar','continuity-*.jar','entity_model_features-*.jar','entity_texture_features_*.jar'); $files=@(Get-ChildItem -LiteralPath $dir -File -Filter '*.jar' | Where-Object { $n=$_.Name; $match=$false; foreach($p in $patterns){ if($n -like $p){$match=$true} }; $match } | Sort-Object -Property FullName -Unique); Write-Host ''; Write-Host ('Found '+$files.Count+' matching mod(s) in: '+$dir); foreach($f in $files){Write-Host ('  '+$f.Name)}; if($files.Count -eq 0){Write-Host 'No matching files found. Nothing was changed.' -ForegroundColor Yellow; exit 0}; Write-Host ''; $moved=0; $failed=0; foreach($f in $files){try{[Microsoft.VisualBasic.FileIO.FileSystem]::DeleteFile($f.FullName,[Microsoft.VisualBasic.FileIO.UIOption]::OnlyErrorDialogs,[Microsoft.VisualBasic.FileIO.RecycleOption]::SendToRecycleBin); Write-Host ('MOVED TO RECYCLE BIN: '+$f.Name) -ForegroundColor Green; $moved++}catch{Write-Host ('FAILED: '+$f.Name+' -- '+$_.Exception.Message) -ForegroundColor Red; $failed++}}; Write-Host ''; Write-Host ('RESULT: moved='+$moved+'; failed='+$failed); if($failed -gt 0){exit 1} } catch { Write-Host ('SCRIPT ERROR: '+$_.Exception.Message) -ForegroundColor Red; exit 1 }"
 if errorlevel 1 (
     echo.
-    echo ERROR: Some files could not be moved. Read the PowerShell messages above.
+    echo The script returned an error. Read the red error message above.
     pause
     goto end
 )
 
 echo.
-echo Finished. Files found were moved to the Windows Recycle Bin.
-echo Files that were not found were skipped.
+echo Completed. Check the report above.
 pause
 goto end
 
